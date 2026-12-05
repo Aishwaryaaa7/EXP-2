@@ -2,7 +2,7 @@
 
 | **Name:** | Aishwarya N| **Reg. No.:** |26015234 |
 |---|---|---|---|
-| **Date:** |03-12-2026 | **Batch / Section:** | |
+| **Date:** |03-12-2026 | **Batch / Section:** |26ODJ102 |
 
 ---
 
@@ -56,7 +56,11 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
+<img width="1178" height="698" alt="Screenshot 2026-12-05 062909" src="https://github.com/user-attachments/assets/224f7706-76f1-4a01-aeea-39dfe126d2a7" />
+
+<img width="1176" height="605" alt="Screenshot 2026-12-05 062929" src="https://github.com/user-attachments/assets/457a5de1-2174-4fa7-a9f3-a7fc95301f1a" />
+
+
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -73,7 +77,7 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### B. Load test – simulation
 
-<img width="984" height="477" alt="Screenshot 2026-12-03 132116" src="https://github.com/user-attachments/assets/2a066056-bd46-4f5b-a888-16bb71c3c6a9" />
+<img width="1253" height="583" alt="Screenshot 2026-12-05 064846" src="https://github.com/user-attachments/assets/a9dc6581-2047-4356-96fd-98c958fd30f1" />
 
 
 **Figure 3:** Virtual Lab simulation – load test
@@ -82,26 +86,30 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test
 
-| S. No. | Voltage(v) | Current(A) |
+| S. No. | Field current if (A)| Generated EMF Eg (V) |
 |:---:|:---:|:---:|
-| 1 |0 | 0|
-| 2 | 115|0.16 |
-| 3 | 126| 0.20|
-| 4 |133 |0.23 |
-| 5 |138 |0.28 |
-| 6 |142 |0.30 |
+| 1 |115|0.16|
+| 2 |120|0.18|
+| 3 |126|0.20|
+| 4 |129|0.21|
+| 5 |133|0.23|
+| 6 |135|0.24|
+| 7 |138|0.28|
+| 8 |142|0.30|
 
 
 ### B. Load test
 
 | S. No. | Current (A) |  voltage (V) |
 |:---:|:---:|:---:|
-| 1 |1.2 | 220|
-| 2 |2.8 |212 |
-| 3 | 3.6| 205|
-| 4 |7 |195 |
-| 5 | 10.2| 184|
-| 6 | 12.7| 176|
+| 1 |1.2|220|
+| 2 |2.8|212|
+| 3 |3.1|208|
+| 4 |3.6|206|
+| 5 |5.5|195|
+| 6 |7.0|195|
+| 7 |7.9|191|
+| 8 |8.6|185|
 
 
 ## FORMULA
